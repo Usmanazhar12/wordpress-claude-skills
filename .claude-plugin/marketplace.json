@@ -1,0 +1,12 @@
+{
+  "name": "usmanazhar-wordpress",
+  "owner": { "name": "Usman Azhar", "url": "https://usmanazhar.dev" },
+  "metadata": { "description": "WordPress, WooCommerce and Elementor skills for Claude Code." },
+  "plugins": [
+    {
+      "name": "wordpress-audit-skills",
+      "source": "./",
+      "description": "Speed audit, WooCommerce admin audit, Elementor editor debugging and launch checks. Reads first, asks before any change."
+    }
+  ]
+}
