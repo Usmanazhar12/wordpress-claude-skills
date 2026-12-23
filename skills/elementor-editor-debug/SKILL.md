@@ -31,7 +31,7 @@ Don't suggest reinstalling Elementor as a first step. It rarely fixes the cause.
 Ask the user to do these in order and stop at the first that works:
 
 1. Hard refresh (Ctrl/Cmd + Shift + R), then a private window or another browser. If that works, the cause is a browser extension or the browser cache.
-2. Elementor → Tools → General → **Safe Mode**: enable it and open the editor.
+2. Elementor → Tools → General → **Safe Mode** (some newer versions: Elementor → Editor → Tools): enable it and open the editor.
    - Loads: a plugin or the theme is in conflict. Go to Step 4.
    - Still fails: server, memory, caching or Elementor itself. Go to Step 3.
 3. Turn Safe Mode off again after the test.

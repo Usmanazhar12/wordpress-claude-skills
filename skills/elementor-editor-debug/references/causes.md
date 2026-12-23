@@ -41,8 +41,8 @@ Elementor uses `admin-ajax.php` and the REST API. A 403 means something refused 
 
 ## Server errors
 
-- Elementor lists 128 MB as the minimum memory and recommends 256 MB or more.
-- The setting goes in `wp-config.php`, above "That's all, stop editing": `define( 'WP_MEMORY_LIMIT', '256M' );`
+- Elementor's requirements page (checked 24 Dec 2026) lists 256 MB for Elementor and Elementor Pro alone, and recommends 512 MB, for example alongside WooCommerce.
+- The setting goes in `wp-config.php`, above "That's all, stop editing": `define( 'WP_MEMORY_LIMIT', '512M' );`
 - The host may cap it lower. Check System Info again afterwards.
 - For a 500 error, the PHP error log names the file. Fix that rather than raising memory blindly.
 
@@ -56,7 +56,7 @@ Elementor and Elementor Pro need compatible versions. It often breaks when the f
 
 ## Loader method
 
-Elementor → Settings → Advanced → **Switch Editor Loader Method**. It helps on some servers. If it makes no difference, set it back, so it doesn't hide another problem later. The setting can move or disappear between Elementor versions.
+Elementor → Settings → Advanced → **Switch Editor Loader Method** (some newer versions: Elementor → Editor → Settings → Advanced). It helps on some servers. If it makes no difference, set it back, so it doesn't hide another problem later. The setting can move or disappear between Elementor versions.
 
 ## One page only
 

@@ -1,6 +1,6 @@
 {
   "name": "wordpress-audit-skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read-only-first WordPress skills: speed audit, WooCommerce admin audit, Elementor editor debugging and launch checks.",
   "author": { "name": "Usman Azhar", "url": "https://usmanazhar.dev" },
   "homepage": "https://github.com/Usmanazhar12/wordpress-claude-skills",
